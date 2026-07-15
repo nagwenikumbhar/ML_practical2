@@ -1,0 +1,15 @@
+PRACTICAL 2: DATA PREPROCESSING (CLEANING)
+
+OBJECTIVE:
+Handle missing values and noisy data.
+
+THEORY CONCEPT:
+Real-world data is often dirty. Preprocessing involves 'Cleaning' (handling nulls) to prevent model errors.
+
+CODE LOGIC:
+1. Load Data: Using pandas.read_csv().
+2. Identify Nulls: Using .isnull().sum().
+3. Imputation: Filling missing values with Mean/Median.
+
+OUTPUT ANALYSIS:
+The final dataset should have 0 null values.
